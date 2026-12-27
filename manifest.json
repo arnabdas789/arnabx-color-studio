@@ -1,1 +1,8 @@
-{"name": "\ud83c\udfa8 ArnabX Color Studio", "short_name": "\ud83c\udfa8 ArnabX Color Studio", "start_url": "./", "display": "standalone"}
+{
+  "name": "Color Studio",
+  "short_name": "Color Studio",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
